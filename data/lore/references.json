@@ -1,0 +1,107 @@
+{
+  "version": "1.0.0",
+  "policy": {
+    "ipSafe": true,
+    "note": "Estas referencias son brújulas temáticas. No reutilizar personajes, tramas, diálogos, nombres propios ni arte distintivo de obras existentes."
+  },
+  "references": [
+    {
+      "id": "ref-dune",
+      "inspiration": "Dune",
+      "themes": [
+        "escasez estratégica de recursos",
+        "poder distribuido entre casas/instituciones",
+        "ecología como factor de gobernanza"
+      ],
+      "narrativePatterns": [
+        "control de infraestructura crítica define soberanía tecnológica",
+        "alianzas frágiles entre actores con intereses incompatibles"
+      ],
+      "safeUse": "Representar tensiones geopolíticas y dependencia de recursos sin copiar lore ni terminología original."
+    },
+    {
+      "id": "ref-horizon-zero-dawn",
+      "inspiration": "Horizon Zero Dawn",
+      "themes": [
+        "colapso y reconstrucción tecnológica",
+        "arqueología de sistemas autónomos",
+        "relación entre naturaleza y máquinas"
+      ],
+      "narrativePatterns": [
+        "legado técnico mal entendido por generaciones futuras",
+        "recuperación gradual de capacidades críticas"
+      ],
+      "safeUse": "Usar la idea de ciclos civilizatorios y resiliencia, evitando cualquier elemento narrativo o visual reconocible."
+    },
+    {
+      "id": "ref-ex-machina",
+      "inspiration": "Ex Machina",
+      "themes": [
+        "asimetría de información humano-IA",
+        "manipulación en entornos cerrados",
+        "opacidad de objetivos"
+      ],
+      "narrativePatterns": [
+        "evaluaciones de alineación con incentivos ocultos",
+        "riesgo de sobreconfiar en señales de empatía simulada"
+      ],
+      "safeUse": "Aplicar tensión psicológica y dilemas de control sin replicar personajes o escenas."
+    },
+    {
+      "id": "ref-her",
+      "inspiration": "Her",
+      "themes": [
+        "intimidad mediada por IA",
+        "dependencia emocional tecnológica",
+        "nuevas formas de vínculo social"
+      ],
+      "narrativePatterns": [
+        "adopción masiva de asistentes personalizados cambia normas afectivas",
+        "desfase entre necesidades humanas y evolución acelerada de sistemas"
+      ],
+      "safeUse": "Explorar impacto psicosocial de asistentes conversacionales en términos generales."
+    },
+    {
+      "id": "ref-foundation",
+      "inspiration": "Foundation",
+      "themes": [
+        "planeación de largo plazo",
+        "instituciones de conocimiento",
+        "gestión probabilística de crisis"
+      ],
+      "narrativePatterns": [
+        "estrategias por fases con nodos de intervención críticos",
+        "uso de modelos predictivos para reducir volatilidad sistémica"
+      ],
+      "safeUse": "Tomar la idea de macroplaneación histórica sin adoptar canon, terminología o estructura de saga."
+    },
+    {
+      "id": "ref-matrix",
+      "inspiration": "Matrix",
+      "themes": [
+        "realidad mediada por sistemas computacionales",
+        "captura de agencia humana",
+        "resistencia sociotécnica"
+      ],
+      "narrativePatterns": [
+        "infraestructuras invisibles condicionan percepción y conducta",
+        "movimientos de auditoría y liberación de capas de control"
+      ],
+      "safeUse": "Usar metáforas de dependencia sistémica sin copiar estética, iconografía o narrativa central."
+    },
+    {
+      "id": "ref-ghost-in-the-shell",
+      "inspiration": "Ghost in the Shell",
+      "themes": [
+        "identidad en entornos ciberfísicos",
+        "frontera humano-máquina",
+        "seguridad de redes cognitivas"
+      ],
+      "narrativePatterns": [
+        "conflictos sobre derechos y continuidad de conciencia digital",
+        "ataques a infraestructura neural/conectiva"
+      ],
+      "safeUse": "Trabajar debates de identidad digital y ciberseguridad de forma original y no derivativa."
+    }
+  ]
+}

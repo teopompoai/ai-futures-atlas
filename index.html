@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AI Futures Atlas — MVP estático</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>AI Futures Atlas</h1>
+        <p class="subtitle">Explorador estático de escenarios (2030 · 2035 · 2045)</p>
+      </div>
+      <button id="simulateBtn" class="simulate-btn">Simular</button>
+    </header>
+
+    <main class="layout">
+      <section class="controls" aria-label="Controles globales">
+        <h2>Variables globales</h2>
+        <div id="sliders" class="sliders"></div>
+
+        <h3>Filtro por horizonte</h3>
+        <div class="horizon-filters">
+          <label><input type="checkbox" value="2030" checked />2030</label>
+          <label><input type="checkbox" value="2035" checked />2035</label>
+          <label><input type="checkbox" value="2045" checked />2045</label>
+        </div>
+
+        <div class="legend">
+          <strong>Leyenda</strong>
+          <p><span class="dot base"></span> Probabilidad base</p>
+          <p><span class="dot adjusted"></span> Probabilidad ajustada</p>
+        </div>
+      </section>
+
+      <section class="graph-area">
+        <div class="graph-header">
+          <h2>Decision graph</h2>
+          <p id="graphMeta"></p>
+        </div>
+        <div id="graphContainer" class="graph-container" aria-label="Grafo de escenarios"></div>
+      </section>
+
+      <aside class="details" id="detailsPanel" aria-live="polite">
+        <h2>Detalle del nodo</h2>
+        <div id="detailsContent">
+          <p>Selecciona un nodo para ver su resumen, probabilidad e impacto.</p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
